@@ -36,7 +36,7 @@ const title = post.data.title;
         })
       }
       <time datetime={post.data.date.toISOString()}>      
-      {post.data.date.toLocaleDateString(lang)}
+      {post.data.date.toLocaleDateString(lang, {timeZone: 'UTC'})}
     </time>
     </p>
     <PrevNextButtons chapterNumber={post.data.chapterNumber}/>
@@ -50,8 +50,10 @@ const title = post.data.title;
       )
     })
   }
+  
 
   <Content class="material-icons" />
+  
 
   <PrevNextButtons chapterNumber={post.data.chapterNumber}/>
   
