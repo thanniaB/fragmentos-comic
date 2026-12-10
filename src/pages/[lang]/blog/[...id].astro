@@ -4,6 +4,7 @@ import { getCollection, render } from "astro:content";
 import { Image } from "astro:assets";
 import PrevNextButtons from "@/components/PrevNextButtons.astro"
 import { useTranslations, type Lang } from "@/i18n";
+import PostComments from "@/components/PostComments.astro";
 const t = useTranslations(Astro.currentLocale as Lang);
 
 
@@ -56,7 +57,7 @@ const title = post.data.title;
   
 
   <PrevNextButtons chapterNumber={post.data.chapterNumber}/>
-  
+  <PostComments/>
 </Layout>
 
 <style>
